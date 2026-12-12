@@ -1,0 +1,16 @@
+{
+  "name": "makefun-u-tidy-panda-32-the-funniest-one-line-th-20261212-v7jl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes a single 1-120 character line of a dying laptop's last words.",
+  "main": "main.ts",
+  "scripts": {
+    "start": "node main.ts",
+    "check": "node --experimental-strip-types main.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
